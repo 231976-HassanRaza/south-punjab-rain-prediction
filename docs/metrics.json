@@ -1,0 +1,69 @@
+{
+  "best_params": {
+    "n_estimators": 200,
+    "max_depth": 20
+  },
+  "test_accuracy": 0.9084931506849315,
+  "test_precision": 0.5860215053763441,
+  "test_recall": 0.2978142076502732,
+  "test_f1": 0.39492753623188404,
+  "test_roc_auc": 0.8656071955099406,
+  "baseline_always_no_rain_accuracy": 0.8997260273972603,
+  "rows": {
+    "train": 10670,
+    "val": 3650,
+    "test": 7300
+  },
+  "per_city_test": {
+    "Bahawalnagar": {
+      "rows": 730,
+      "rain_rate": 0.1136986301369863,
+      "roc_auc": 0.8811847079197781
+    },
+    "Bahawalpur": {
+      "rows": 730,
+      "rain_rate": 0.08082191780821918,
+      "roc_auc": 0.8813685619742857
+    },
+    "Dera Ghazi Khan": {
+      "rows": 730,
+      "rain_rate": 0.09178082191780822,
+      "roc_auc": 0.8653677314783549
+    },
+    "Khanewal": {
+      "rows": 730,
+      "rain_rate": 0.1095890410958904,
+      "roc_auc": 0.8722115384615385
+    },
+    "Layyah": {
+      "rows": 730,
+      "rain_rate": 0.1232876712328767,
+      "roc_auc": 0.8576996527777778
+    },
+    "Multan": {
+      "rows": 730,
+      "rain_rate": 0.09041095890410959,
+      "roc_auc": 0.8577491785323111
+    },
+    "Muzaffargarh": {
+      "rows": 730,
+      "rain_rate": 0.09178082191780822,
+      "roc_auc": 0.8821278224263299
+    },
+    "Rahim Yar Khan": {
+      "rows": 730,
+      "rain_rate": 0.06575342465753424,
+      "roc_auc": 0.875824780058651
+    },
+    "Sahiwal": {
+      "rows": 730,
+      "rain_rate": 0.13424657534246576,
+      "roc_auc": 0.8358628261431154
+    },
+    "Vehari": {
+      "rows": 730,
+      "rain_rate": 0.10136986301369863,
+      "roc_auc": 0.8429466051417271
+    }
+  }
+}
